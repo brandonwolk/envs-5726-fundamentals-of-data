@@ -23,3 +23,15 @@ This project evaluates whether distance from urbanized coastlines and inclusion 
 * `Florida_Reef_Coral_Analysis.ipynb`: End-to-end Google Colab notebook containing data ingestion, validation checks, statistical tests, and figure generation.
 * `Florida_Reef_Coral_Analysis_Lineage-v3.xlsx`: Compiled multi-tab audit workbook containing raw validation logs, annual summaries, shared-species controls, and omnibus test results.
 * `05_advanced_stats_and_posthoc.csv`: Bonferroni-corrected pairwise Mann-Whitney $U$ and $2 \times 2$ Chi-square odds ratio results.
+
+## How to Reproduce
+1. Open `Florida_Reef_Coral_Analysis.ipynb` in Google Colab (or any Python 3.10+ environment with `pandas`, `numpy`, `scipy`, `matplotlib`, `geopandas`, `shapely`, and `openpyxl` installed).
+2. Run all cells top-to-bottom. The script pulls the live 2016-2024 dataset directly from the NOAA NCEI ERDDAP server, runs all validation checks and statistical tests, and regenerates the figures, `Florida_Reef_Coral_Analysis_Lineage-v3.xlsx`, and `05_advanced_stats_and_posthoc.csv`.
+
+## References
+* Dobbelaere, T., Holstein, D. M., Muller, E. M., Gramer, L. J., McEachron, L., Williams, S. D., & Hanert, E. (2022). Connecting the dots: Transmission of stony coral tissue loss disease from the Marquesas to the Dry Tortugas. *Frontiers in Marine Science*, 9, 778938. https://doi.org/10.3389/fmars.2022.778938
+* Hughes, T. P., Kerry, J. T., Connolly, S. R., Baird, A. H., Eakin, C. M., Heron, S. F., Hoey, A. S., Hoogenboom, M. O., Jacobson, M., Liu, G., Pratchett, M. S., Skirving, W., & Torda, G. (2019). Ecological memory modifies the cumulative impact of recurrent climate extremes. *Nature Climate Change*, 9(1), 40-43. https://doi.org/10.1038/s41558-018-0351-2
+* Muller, E. M., Sartor, C., Alcaraz, N. I., & van Woesik, R. (2020). Spatial epidemiology of the stony-coral-tissue-loss disease in Florida. *Frontiers in Marine Science*, 7, 163. https://doi.org/10.3389/fmars.2020.00163
+* Neely, K. L., Nowicki, R. J., Dobler, M. A., Chaparro, A. A., Miller, S. M., & Toth, K. A. (2024). Too hot to handle? The impact of the 2023 marine heatwave on Florida Keys coral. *Frontiers in Marine Science*, 11, 1489273. https://doi.org/10.3389/fmars.2024.1489273
+* Precht, W. F., Gintert, B. E., Robbart, M. L., Fura, R., & Van Woesik, R. (2016). Unprecedented disease-related coral mortality in southeastern Florida. *Scientific Reports*, 6, 31374. https://doi.org/10.1038/srep31374
+* Walton, C. J., Hayes, N. K., & Gilliam, D. S. (2018). Impacts of a regional, multi-year, multi-species coral disease outbreak in Southeast Florida. *Frontiers in Marine Science*, 5, 323. https://doi.org/10.3389/fmars.2018.00323
