@@ -1,4 +1,4 @@
-# Regional and Temporal Variation in Adult Coral Colony Size and Condition Across the Florida Reef Tract (2016-2024)
+# Urban Proximity, Marine Reserve Protection, and Adult Coral Demographics Across the Florida Reef Tract (2016-2024)
 
 **Course:** ENVS 5726: Fundamentals of Data (Term Project)  
 **Author:** Brandon Wolk  
